@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dr-samira-haouam.pages.dev/sitemap.xml

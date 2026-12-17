@@ -1,0 +1,501 @@
+{
+  "meta": {
+    "defaultLang": "fr",
+    "projectName": "dr-samira-haouam",
+    "brand": "Docteur Samira Haouam",
+    "logo": "images/client/profile.png"
+  },
+  "contact": {
+    "phones": [
+      { "display": "0553 67 13 87", "tel": "+213553671387" },
+      { "display": "+213 779 19 03 71", "tel": "+213779190371" }
+    ],
+    "whatsapp": "213553671387",
+    "email": "samirahaouam16@gmail.com",
+    "mapsUrl": "https://maps.app.goo.gl/Jg5FNesWUdxNBnPV8?g_st=atm",
+    "facebook": "https://www.facebook.com/share/1EtbkQWxGp",
+    "instagram": "https://www.instagram.com/dr_haouam_samira/"
+  },
+  "fr": {
+    "dir": "ltr",
+    "title": "Docteur Samira Haouam | Médecine générale, diabétologie, allergologie & médecine esthétique à Bordj El Kiffan",
+    "description": "Cabinet du Docteur Samira Haouam au Lido, Bordj El Kiffan (Alger) : consultation générale, suivi du diabète et de l'hypertension, allergologie, échographie, ECG et médecine esthétique aux résultats naturels. Prenez rendez-vous par WhatsApp ou téléphone.",
+    "brand": {
+      "name": "Docteur Samira Haouam",
+      "sub": "Médecine générale & médecine esthétique",
+      "logoAlt": "Logo du Docteur Samira Haouam, médecine esthétique, santé beauté confiance"
+    },
+    "topbar": {
+      "address": "Rue Saidi Ahmed n°17, Lido, Bordj El Kiffan, Alger",
+      "phone": "0553 67 13 87"
+    },
+    "nav": [
+      { "href": "#accueil", "label": "Accueil" },
+      { "href": "#cabinet", "label": "Le Cabinet" },
+      { "href": "#soins-medicaux", "label": "Soins médicaux" },
+      { "href": "#esthetique", "label": "Médecine esthétique" },
+      { "href": "#galerie", "label": "Galerie" },
+      { "href": "#contact", "label": "Contact" }
+    ],
+    "navCta": "Prendre rendez-vous",
+    "hero": {
+      "badge": "Résultat Naturel · Lido, Bordj El Kiffan",
+      "titleTop": "Votre santé, votre beauté,",
+      "titleAccent": "en toute confiance.",
+      "text": "Docteur Samira Haouam vous accueille à Bordj El Kiffan pour un suivi médical complet et des soins esthétiques doux, pensés pour révéler votre éclat naturel. Plus de 20 ans d'expérience, à l'écoute de toute la famille.",
+      "primaryCta": "Prendre rendez-vous",
+      "secondaryCta": "Appeler le cabinet",
+      "specialties": ["Médecine générale", "Diabétologie", "Allergologie", "Médecine esthétique"],
+      "stats": [
+        { "value": "20+", "label": "ans d'expérience" },
+        { "value": "4", "label": "domaines d'expertise" },
+        { "value": "37K", "label": "communauté Instagram" }
+      ],
+      "note": "Consultations médicales et soins esthétiques sur rendez-vous.",
+      "cardTitle": "Cabinet Médical Dr Haouam Samira",
+      "cardText": "Rue Saidi Ahmed n°17, Lido, Bordj El Kiffan, Alger",
+      "cardBadge": "Résultat Naturel"
+    },
+    "trust": [
+      { "icon": "heart", "title": "Résultat Naturel", "text": "Des soins esthétiques mesurés, pour un visage qui reste le vôtre." },
+      { "icon": "award", "title": "20 ans d'expérience", "text": "Une expertise médicale complète, de l'enfant à l'adulte." },
+      { "icon": "stethoscope", "title": "Prise en charge globale", "text": "Médecine générale, diabétologie, allergologie et esthétique au même endroit." },
+      { "icon": "whatsapp", "title": "Rendez-vous simplifié", "text": "Réservez votre créneau en quelques clics, par WhatsApp ou par téléphone." }
+    ],
+    "about": {
+      "eyebrow": "Le Cabinet",
+      "title": "Une médecin, plusieurs expertises, un seul objectif : votre bien-être.",
+      "paragraphs": [
+        "Situé au cœur du Lido à Bordj El Kiffan, le cabinet du Docteur Samira Haouam réunit la médecine générale, le suivi du diabète et de l'hypertension, l'allergologie et la prise en charge de l'asthme, ainsi que l'échographie et l'ECG avec interprétation.",
+        "Forte de plus de 20 ans d'expérience, le Dr Haouam accompagne enfants, adultes et seniors avec une attention particulière portée à l'écoute, à la prévention et à la personnalisation de chaque suivi.",
+        "Le cabinet propose également la médecine esthétique sans chirurgie : un amincissement et un lifting corporel non invasifs, et des traitements injectables ciblés pour un résultat naturel."
+      ],
+      "checklistTitle": "Au cabinet, vous trouverez",
+      "checklist": [
+        "Consultation générale : enfant, adulte, homme, femme",
+        "Allergologie et prise en charge de l'asthme",
+        "Suivi du diabète et de l'hypertension",
+        "Échographie générale et obstétricale, ECG avec interprétation",
+        "Amincissement et lifting corporel non chirurgical",
+        "Médecine esthétique sans chirurgie et injectables"
+      ],
+      "factsTitle": "Informations pratiques",
+      "facts": [
+        { "icon": "pin", "label": "Adresse", "value": "Rue Saidi Ahmed n°17, Lido, Bordj El Kiffan, Alger, 16000" },
+        { "icon": "phone", "label": "Téléphone & WhatsApp", "value": "0553 67 13 87 · +213 779 19 03 71" },
+        { "icon": "mail", "label": "E-mail", "value": "samirahaouam16@gmail.com" }
+      ],
+      "imageAlt": "Bannière officielle du cabinet du Dr Samira Haouam à Bordj El Kiffan"
+    },
+    "medical": {
+      "eyebrow": "Soins médicaux",
+      "title": "Une prise en charge médicale complète pour toute la famille",
+      "text": "Du bilan de routine au suivi d'une maladie chronique, chaque consultation prend le temps d'expliquer, de rassurer et d'orienter.",
+      "items": [
+        {
+          "icon": "stethoscope",
+          "tag": "Enfant & adulte",
+          "title": "Consultation générale",
+          "text": "Consultations pour enfant, adulte, homme et femme : diagnostic, prévention, certificats et suivi personnalisé.",
+          "image": "images/client/flyer-consultation.jpg",
+          "imageAlt": "Visuel officiel : consultation générale au cabinet du Dr Haouam"
+        },
+        {
+          "icon": "activity",
+          "tag": "Suivi chronique",
+          "title": "Diabétologie & hypertension",
+          "text": "Suivi du diabète et de l'hypertension artérielle, avec des conseils concrets d'hygiène de vie et un accompagnement dans la durée.",
+          "image": "images/client/flyer-diabete.jpg",
+          "imageAlt": "Visuel officiel : suivi du diabète et de l'hypertension"
+        },
+        {
+          "icon": "shield",
+          "tag": "Diagnostic & suivi",
+          "title": "Allergologie & asthme",
+          "text": "Diagnostic et prise en charge des allergies et de l'asthme, pour un quotidien plus respirable, petits et grands.",
+          "image": "images/client/flyer-allergie.jpg",
+          "imageAlt": "Visuel officiel : allergologie et prise en charge de l'asthme"
+        },
+        {
+          "icon": "monitor",
+          "tag": "Examens au cabinet",
+          "title": "Échographie & ECG",
+          "text": "Échographie générale et obstétricale, ECG avec interprétation : des examens réalisés au cabinet pour un suivi plus rapide.",
+          "image": "images/client/flyer-services-2.jpg",
+          "imageAlt": "Visuel officiel : échographie, ECG et médecine esthétique"
+        },
+        {
+          "icon": "sparkles",
+          "tag": "Sans chirurgie",
+          "title": "Amincissement & lifting corporel non chirurgical",
+          "text": "Des protocoles non invasifs pour raffermir la peau et accompagner une silhouette plus tonique, sans chirurgie.",
+          "image": "",
+          "imageAlt": ""
+        }
+      ]
+    },
+    "aesthetic": {
+      "eyebrow": "Médecine esthétique & injectables",
+      "title": "Révéler votre éclat, sans jamais le dénaturer.",
+      "text": "Des protocoles injectables et régénérants, adaptés à votre visage et à votre âge, toujours dans le respect de vos traits et de votre expression.",
+      "items": [
+        {
+          "icon": "layers",
+          "title": "Inducteurs de collagène",
+          "text": "Stimulent la production naturelle de collagène pour redonner fermeté et densité à la peau, progressivement.",
+          "image": "images/stock/facial-mask.jpg",
+          "imageAlt": "Illustration : soin du visage en institut (photo d'illustration)"
+        },
+        {
+          "icon": "droplet",
+          "title": "Skinboosters",
+          "text": "Une hydratation profonde et durable, pour une peau repulpée, lumineuse et reposée.",
+          "image": "images/stock/facial-care.jpg",
+          "imageAlt": "Illustration : soin du visage (photo d'illustration)"
+        },
+        {
+          "icon": "gem",
+          "title": "Filler",
+          "text": "Comble les volumes manquants et corrige les rides profondes avec précision, pour un résultat harmonieux.",
+          "image": "images/stock/cream-serum.jpg",
+          "imageAlt": "Illustration : sérum de soin et feuille d'eucalyptus sur lin blanc (photo d'illustration)"
+        },
+        {
+          "icon": "feather",
+          "title": "Botox",
+          "text": "Atténue les rides d'expression et prévient leur installation, tout en préservant la mobilité et le naturel du regard.",
+          "image": "images/stock/lotion-towel.jpg",
+          "imageAlt": "Illustration : soin hydratant et serviette (photo d'illustration)"
+        }
+      ],
+      "disclaimer": "Visuels d'illustration (photos de stock). Ils seront remplacés par les photos réelles du cabinet.",
+      "cta": "Demander un avis esthétique"
+    },
+    "approach": {
+      "eyebrow": "Notre approche",
+      "title": "Le Résultat Naturel, une philosophie avant tout",
+      "text": "Chaque geste est pensé pour vous ressembler. Chez le Dr Haouam, l'esthétique ne se voit pas : elle se devine dans une peau reposée et un visage en harmonie.",
+      "pillars": [
+        { "icon": "message", "title": "Écoute & diagnostic", "text": "Un premier échange pour comprendre vos attentes, votre histoire et ce qui vous met en confiance." },
+        { "icon": "clipboard", "title": "Protocole sur mesure", "text": "Des soins choisis ensemble, adaptés à votre peau, votre âge et votre rythme de vie." },
+        { "icon": "target", "title": "Gestes précis", "text": "Des techniques maîtrisées et des produits référencés, pour un résultat graduel et harmonieux." },
+        { "icon": "heart", "title": "Suivi & conseils", "text": "Un accompagnement après le soin et des conseils simples pour prolonger les effets." }
+      ],
+      "imageAlt": "Feuillage naturel, symbole de douceur et de résultat naturel"
+    },
+    "gallery": {
+      "eyebrow": "Galerie",
+      "title": "Le cabinet en images",
+      "text": "Visuels officiels du cabinet et des services du Docteur Samira Haouam.",
+      "items": [
+        { "src": "images/client/flyer-cabinet.png", "caption": "Cabinet Dr Haouam Samira, Bordj El Kiffan", "wide": true, "alt": "Bannière officielle du cabinet Dr Samira Haouam" },
+        { "src": "images/client/flyer-services-1.jpg", "caption": "Nos services : consultation, allergologie, diabète", "wide": false, "alt": "Visuel officiel : nos services au cabinet Dr Haouam Samira" },
+        { "src": "images/client/flyer-consultation.jpg", "caption": "Consultation générale", "wide": false, "alt": "Visuel officiel : consultation générale" },
+        { "src": "images/client/flyer-allergie.jpg", "caption": "Allergologie et asthme", "wide": false, "alt": "Visuel officiel : allergologie et prise en charge de l'asthme" },
+        { "src": "images/client/flyer-diabete.jpg", "caption": "Suivi du diabète et de l'hypertension", "wide": false, "alt": "Visuel officiel : suivi du diabète et de l'hypertension" },
+        { "src": "images/client/flyer-services-2.jpg", "caption": "Échographie, ECG et médecine esthétique", "wide": false, "alt": "Visuel officiel : échographie, ECG, amincissement et médecine esthétique" }
+      ],
+      "note": "Cliquez sur une image pour l'agrandir."
+    },
+    "contact": {
+      "eyebrow": "Contact & rendez-vous",
+      "title": "Prenons rendez-vous",
+      "text": "Remplissez le formulaire : votre demande s'ouvre directement dans WhatsApp, prête à envoyer. Vous pouvez aussi appeler le cabinet.",
+      "form": {
+        "name": "Nom et prénom",
+        "namePlaceholder": "Votre nom",
+        "phone": "Téléphone",
+        "phonePlaceholder": "Ex. 0553 67 13 87",
+        "reason": "Motif de consultation",
+        "reasons": ["Consultation générale", "Suivi diabète / hypertension", "Allergologie / asthme", "Échographie / ECG", "Médecine esthétique", "Autre demande"],
+        "message": "Message (facultatif)",
+        "messagePlaceholder": "Précisez votre demande ou vos disponibilités...",
+        "submit": "Envoyer ma demande via WhatsApp",
+        "note": "Votre demande est transmise via WhatsApp. Aucune donnée n'est stockée sur ce site.",
+        "error": "Merci d'indiquer votre nom et votre numéro de téléphone."
+      },
+      "success": {
+        "title": "Merci ! Votre demande est prête dans WhatsApp.",
+        "text": "Si WhatsApp ne s'ouvre pas automatiquement, utilisez le bouton ci-dessous ou appelez le cabinet au 0553 67 13 87.",
+        "wa": "Ouvrir WhatsApp",
+        "call": "Appeler le cabinet",
+        "again": "Envoyer une autre demande"
+      },
+      "info": {
+        "addressTitle": "Adresse",
+        "address": "Rue Saidi Ahmed n°17, Lido, Bordj El Kiffan, Alger, 16000",
+        "directions": "Itinéraire sur Google Maps",
+        "phoneTitle": "Téléphone & WhatsApp",
+        "emailTitle": "E-mail",
+        "socialTitle": "Suivez le cabinet",
+        "instagram": "Instagram",
+        "facebook": "Facebook"
+      }
+    },
+    "footer": {
+      "about": "Cabinet du Docteur Samira Haouam : médecine générale, diabétologie, allergologie et médecine esthétique à Bordj El Kiffan, Alger. Le résultat naturel, en confiance.",
+      "linksTitle": "Navigation",
+      "contactTitle": "Contact",
+      "socialTitle": "Réseaux sociaux",
+      "legal": "© 2026 Cabinet Docteur Samira Haouam. Tous droits réservés.",
+      "disclaimer": "Les informations de ce site sont fournies à titre indicatif et ne remplacent pas une consultation médicale.",
+      "credit": "Site conçu par Anixis"
+    },
+    "ui": {
+      "langSwitch": "العربية",
+      "langSwitchLabel": "Passer en arabe",
+      "menu": "Ouvrir le menu",
+      "close": "Fermer",
+      "lightbox": "Agrandir l'image",
+      "prev": "Image précédente",
+      "next": "Image suivante",
+      "waIntro": "Bonjour, je souhaite prendre rendez-vous avec le Docteur Samira Haouam.",
+      "waName": "Nom",
+      "waPhone": "Téléphone",
+      "waReason": "Motif",
+      "waMessage": "Message",
+      "bookNow": "Prendre rendez-vous"
+    }
+  },
+  "ar": {
+    "dir": "rtl",
+    "title": "الدكتورة سميرة هوام | طب عام، سكري، حساسية وطب تجميلي — برج الكيفان، الجزائر",
+    "description": "عيادة الدكتورة سميرة هوام بليدو، برج الكيفان (الجزائر): استشارة عامة، متابعة السكري وارتفاع ضغط الدم، الحساسية، التصوير بالصدى، تخطيط القلب والطب التجميلي بنتائج طبيعية. احجز موعدك عبر واتساب أو الهاتف.",
+    "brand": {
+      "name": "الدكتورة سميرة هوام",
+      "sub": "الطب العام والطب التجميلي",
+      "logoAlt": "شعار الدكتورة سميرة هوام، الطب التجميلي، صحة جمال ثقة"
+    },
+    "topbar": {
+      "address": "17 شارع سعيدي أحمد، ليدو، برج الكيفان، الجزائر",
+      "phone": "0553 67 13 87"
+    },
+    "nav": [
+      { "href": "#accueil", "label": "الرئيسية" },
+      { "href": "#cabinet", "label": "العيادة" },
+      { "href": "#soins-medicaux", "label": "الخدمات الطبية" },
+      { "href": "#esthetique", "label": "الطب التجميلي" },
+      { "href": "#galerie", "label": "الصور" },
+      { "href": "#contact", "label": "اتصل بنا" }
+    ],
+    "navCta": "احجز موعدك",
+    "hero": {
+      "badge": "نتائج طبيعية · ليدو، برج الكيفان",
+      "titleTop": "صحتك وجمالك،",
+      "titleAccent": "بين يدي طبيبة خبيرة.",
+      "text": "تستقبلك الدكتورة سميرة هوام في عيادتها ببرج الكيفان لمتابعة طبية شاملة وعناية تجميلية لطيفة تُبرز جمالك الطبيعي. أكثر من 20 سنة من الخبرة، في خدمة جميع أفراد العائلة.",
+      "primaryCta": "احجز موعدك",
+      "secondaryCta": "اتصل بالعيادة",
+      "specialties": ["الطب العام", "طب السكري", "طب الحساسية", "الطب التجميلي"],
+      "stats": [
+        { "value": "+20", "label": "سنة من الخبرة" },
+        { "value": "4", "label": "مجالات اختصاص" },
+        { "value": "37 ألف", "label": "متابع على إنستغرام" }
+      ],
+      "note": "الاستشارات الطبية والجلسات التجميلية تُجرى بموعد مسبق.",
+      "cardTitle": "عيادة الدكتور هوام سميرة",
+      "cardText": "17 شارع سعيدي أحمد، ليدو، برج الكيفان، الجزائر",
+      "cardBadge": "نتائج طبيعية"
+    },
+    "trust": [
+      { "icon": "heart", "title": "نتائج طبيعية", "text": "عناية تجميلية مدروسة، تحافظ على ملامحك الخاصة." },
+      { "icon": "award", "title": "20 سنة من الخبرة", "text": "خبرة طبية شاملة، من الطفل إلى المسنّ." },
+      { "icon": "stethoscope", "title": "رعاية متكاملة", "text": "الطب العام، السكري، الحساسية والطب التجميلي في مكان واحد." },
+      { "icon": "whatsapp", "title": "موعد بكل سهولة", "text": "احجز موعدك عبر واتساب أو الهاتف في خطوات بسيطة." }
+    ],
+    "about": {
+      "eyebrow": "العيادة",
+      "title": "طبيبة واحدة، تخصصات متعددة، وهدف واحد: راحتك.",
+      "paragraphs": [
+        "تقع عيادة الدكتورة سميرة هوام في قلب حي ليدو ببرج الكيفان، وتجمع بين الطب العام، ومتابعة السكري وارتفاع ضغط الدم، وطب الحساسية ورعاية الربو، إضافة إلى التصوير بالصدى وتخطيط القلب مع تفسير النتائج.",
+        "بخبرة تتجاوز 20 سنة، ترافق الدكتورة هوام الأطفال والبالغين وكبار السن، مع اهتمام خاص بالإنصات والوقاية وتخصيص المتابعة لكل مريض.",
+        "كما تقدّم العيادة خدمات الطب التجميلي دون جراحة: التنحيف وشدّ الجسم بطرق غير جراحية، وعلاجات بالحقن مدروسة للحصول على نتيجة طبيعية."
+      ],
+      "checklistTitle": "ماذا تجد في العيادة",
+      "checklist": [
+        "استشارة عامة: الطفل، البالغ، الرجل والمرأة",
+        "طب الحساسية ورعاية الربو",
+        "متابعة السكري وارتفاع ضغط الدم",
+        "التصوير بالصدى العام والتوليدي، وتخطيط القلب مع التفسير",
+        "التنحيف وشدّ الجسم دون جراحة",
+        "الطب التجميلي دون جراحة والحقن"
+      ],
+      "factsTitle": "معلومات عملية",
+      "facts": [
+        { "icon": "pin", "label": "العنوان", "value": "17 شارع سعيدي أحمد، ليدو، برج الكيفان، الجزائر، 16000" },
+        { "icon": "phone", "label": "الهاتف وواتساب", "value": "0553 67 13 87" },
+        { "icon": "mail", "label": "البريد الإلكتروني", "value": "samirahaouam16@gmail.com" }
+      ],
+      "imageAlt": "لافتة رسمية لعيادة الدكتورة سميرة هوام ببرج الكيفان"
+    },
+    "medical": {
+      "eyebrow": "الخدمات الطبية",
+      "title": "رعاية طبية شاملة لكل أفراد العائلة",
+      "text": "من الفحص الدوري إلى متابعة الأمراض المزمنة، كل استشارة تأخذ وقتها للشرح والطمأنة والتوجيه.",
+      "items": [
+        {
+          "icon": "stethoscope",
+          "tag": "الأطفال والبالغون",
+          "title": "الاستشارة العامة",
+          "text": "استشارات للأطفال والبالغين من الرجال والنساء: تشخيص، وقاية، شهادات طبية ومتابعة شخصية.",
+          "image": "images/client/flyer-consultation.jpg",
+          "imageAlt": "تصميم رسمي: الاستشارة العامة بعيادة الدكتور هوام"
+        },
+        {
+          "icon": "activity",
+          "tag": "متابعة الأمراض المزمنة",
+          "title": "السكري وارتفاع ضغط الدم",
+          "text": "متابعة مرض السكري وارتفاع ضغط الدم، مع نصائح عملية لنمط حياة صحي ومرافقة على المدى الطويل.",
+          "image": "images/client/flyer-diabete.jpg",
+          "imageAlt": "تصميم رسمي: متابعة السكري وارتفاع ضغط الدم"
+        },
+        {
+          "icon": "shield",
+          "tag": "تشخيص ومتابعة",
+          "title": "الحساسية والربو",
+          "text": "تشخيص ورعاية الحساسية والربو، من أجل يوم أكثر راحة للصغار والكبار.",
+          "image": "images/client/flyer-allergie.jpg",
+          "imageAlt": "تصميم رسمي: طب الحساسية ورعاية الربو"
+        },
+        {
+          "icon": "monitor",
+          "tag": "فحوصات بالعيادة",
+          "title": "التصوير بالصدى وتخطيط القلب",
+          "text": "تصوير بالصدى عام وتوليدي، وتخطيط للقلب مع تفسير النتائج: فحوصات تُجرى بالعيادة لمتابعة أسرع.",
+          "image": "images/client/flyer-services-2.jpg",
+          "imageAlt": "تصميم رسمي: التصوير بالصدى، تخطيط القلب والطب التجميلي"
+        },
+        {
+          "icon": "sparkles",
+          "tag": "دون جراحة",
+          "title": "التنحيف وشد الجسم دون جراحة",
+          "text": "بروتوكولات غير جراحية لشد البشرة والحصول على قوام أكثر تناسقاً، دون عمليات.",
+          "image": "",
+          "imageAlt": ""
+        }
+      ]
+    },
+    "aesthetic": {
+      "eyebrow": "الطب التجميلي والحقن",
+      "title": "نُبرز جمالك، دون أن نغيّر ملامحك.",
+      "text": "بروتوكولات علاجية بالحقن وتجديد البشرة، تُختار بحسب وجهك وعمرك، مع احترام تام لملامحك وتعبيراتك.",
+      "items": [
+        {
+          "icon": "layers",
+          "title": "محفزات الكولاجين",
+          "text": "تحفّز إنتاج الكولاجين الطبيعي لتعيد للبشرة شدّها وكثافتها تدريجياً.",
+          "image": "images/stock/facial-mask.jpg",
+          "imageAlt": "صورة توضيحية: عناية بالوجه (صورة من بنك صور)"
+        },
+        {
+          "icon": "droplet",
+          "title": "سكين بوستر",
+          "text": "ترطيب عميق يدوم طويلاً، لبشرة ممتلئة ومشرقة ومرتاحة.",
+          "image": "images/stock/facial-care.jpg",
+          "imageAlt": "صورة توضيحية: جلسة عناية بالوجه (صورة من بنك صور)"
+        },
+        {
+          "icon": "gem",
+          "title": "الفيلر",
+          "text": "يعوّض الحجم المفقود ويصحّح التجاعيد العميقة بدقة، لنتيجة متناسقة.",
+          "image": "images/stock/cream-serum.jpg",
+          "imageAlt": "صورة توضيحية: سيروم عناية وورقة أوكالبتوس على قماش كتاني أبيض (صورة من بنك صور)"
+        },
+        {
+          "icon": "feather",
+          "title": "البوتوكس",
+          "text": "يخفّف تجاعيد التعبير ويقي من تفاقمها، مع الحفاظ على حركة الوجه وطبيعية النظرة.",
+          "image": "images/stock/lotion-towel.jpg",
+          "imageAlt": "صورة توضيحية: مستحضر ترطيب ومنشفة (صورة من بنك صور)"
+        }
+      ],
+      "disclaimer": "الصور المعروضة توضيحية (صور من بنك صور). سيتم استبدالها بصور حقيقية من العيادة.",
+      "cta": "اطلب استشارة تجميلية"
+    },
+    "approach": {
+      "eyebrow": "نهجنا",
+      "title": "«النتيجة الطبيعية» فلسفة قبل كل شيء",
+      "text": "كل تفصيل مدروس ليشبهك. في عيادة الدكتورة هوام، الجمال لا يُفتعل، بل يظهر في بشرة مرتاحة ووجه متناسق.",
+      "pillars": [
+        { "icon": "message", "title": "إنصات وتشخيص", "text": "حوار أول لفهم توقعاتك وتاريخك وما يمنحك الثقة." },
+        { "icon": "clipboard", "title": "بروتوكول على المقاس", "text": "علاجات تُختار معاً، تناسب بشرتك وعمرك وإيقاع حياتك." },
+        { "icon": "target", "title": "لمسات دقيقة", "text": "تقنيات متقنة ومنتجات موثوقة، لنتيجة تدريجية ومتناسقة." },
+        { "icon": "heart", "title": "متابعة ونصائح", "text": "مرافقة بعد الجلسة ونصائح بسيطة للحفاظ على النتائج." }
+      ],
+      "imageAlt": "أوراق طبيعية خضراء، رمز اللطف والنتيجة الطبيعية"
+    },
+    "gallery": {
+      "eyebrow": "الصور",
+      "title": "العيادة في صور",
+      "text": "صور رسمية للعيادة وخدمات الدكتورة سميرة هوام.",
+      "items": [
+        { "src": "images/client/flyer-cabinet.png", "caption": "عيادة الدكتور هوام سميرة، برج الكيفان", "wide": true, "alt": "لافتة رسمية لعيادة الدكتور هوام سميرة" },
+        { "src": "images/client/flyer-services-1.jpg", "caption": "خدماتنا: الاستشارة، الحساسية، السكري", "wide": false, "alt": "تصميم رسمي: خدمات عيادة الدكتور هوام سميرة" },
+        { "src": "images/client/flyer-consultation.jpg", "caption": "الاستشارة العامة", "wide": false, "alt": "تصميم رسمي: الاستشارة العامة" },
+        { "src": "images/client/flyer-allergie.jpg", "caption": "الحساسية والربو", "wide": false, "alt": "تصميم رسمي: الحساسية ورعاية الربو" },
+        { "src": "images/client/flyer-diabete.jpg", "caption": "متابعة السكري وارتفاع ضغط الدم", "wide": false, "alt": "تصميم رسمي: متابعة السكري وارتفاع ضغط الدم" },
+        { "src": "images/client/flyer-services-2.jpg", "caption": "الصدى، تخطيط القلب والطب التجميلي", "wide": false, "alt": "تصميم رسمي: الصدى، تخطيط القلب، التنحيف والطب التجميلي" }
+      ],
+      "note": "اضغط على أي صورة لتكبيرها."
+    },
+    "contact": {
+      "eyebrow": "اتصل بنا والمواعيد",
+      "title": "لنحدد موعدك",
+      "text": "املأ النموذج: يُفتح طلبك مباشرة في واتساب جاهزاً للإرسال. يمكنك أيضاً الاتصال بالعيادة.",
+      "form": {
+        "name": "الاسم واللقب",
+        "namePlaceholder": "اسمك الكامل",
+        "phone": "رقم الهاتف",
+        "phonePlaceholder": "مثال: 0553 67 13 87",
+        "reason": "سبب الاستشارة",
+        "reasons": ["استشارة عامة", "متابعة السكري / ضغط الدم", "الحساسية / الربو", "التصوير بالصدى / تخطيط القلب", "الطب التجميلي", "طلب آخر"],
+        "message": "رسالة (اختياري)",
+        "messagePlaceholder": "اذكر تفاصيل طلبك أو أوقات توفرك...",
+        "submit": "أرسل الطلب عبر واتساب",
+        "note": "يُرسَل طلبك عبر واتساب. لا يتم تخزين أي بيانات على هذا الموقع.",
+        "error": "يرجى إدخال الاسم ورقم الهاتف."
+      },
+      "success": {
+        "title": "شكراً! طلبك جاهز في واتساب.",
+        "text": "إذا لم يُفتح واتساب تلقائياً، استخدم الزر أدناه أو اتصل بالعيادة على 0553 67 13 87.",
+        "wa": "افتح واتساب",
+        "call": "اتصل بالعيادة",
+        "again": "إرسال طلب آخر"
+      },
+      "info": {
+        "addressTitle": "العنوان",
+        "address": "17 شارع سعيدي أحمد، ليدو، برج الكيفان، الجزائر، 16000",
+        "directions": "الاتجاهات على خرائط جوجل",
+        "phoneTitle": "الهاتف وواتساب",
+        "emailTitle": "البريد الإلكتروني",
+        "socialTitle": "تابع العيادة",
+        "instagram": "إنستغرام",
+        "facebook": "فيسبوك"
+      }
+    },
+    "footer": {
+      "about": "عيادة الدكتورة سميرة هوام: طب عام، سكري، حساسية وطب تجميلي ببرج الكيفان، الجزائر. نتائج طبيعية، بثقة.",
+      "linksTitle": "روابط سريعة",
+      "contactTitle": "للتواصل",
+      "socialTitle": "شبكات التواصل",
+      "legal": "© 2026 عيادة الدكتورة سميرة هوام. جميع الحقوق محفوظة.",
+      "disclaimer": "المعلومات الواردة في هذا الموقع لأغراض تعريفية فقط ولا تُغني عن الاستشارة الطبية.",
+      "credit": "تصميم وتطوير: Anixis"
+    },
+    "ui": {
+      "langSwitch": "Français",
+      "langSwitchLabel": "التبديل إلى الفرنسية",
+      "menu": "افتح القائمة",
+      "close": "إغلاق",
+      "lightbox": "تكبير الصورة",
+      "prev": "الصورة السابقة",
+      "next": "الصورة التالية",
+      "waIntro": "مرحباً، أود حجز موعد لدى الدكتورة سميرة هوام.",
+      "waName": "الاسم",
+      "waPhone": "الهاتف",
+      "waReason": "السبب",
+      "waMessage": "رسالة",
+      "bookNow": "احجز موعدك"
+    }
+  }
+}
